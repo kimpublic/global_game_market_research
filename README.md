@@ -1,0 +1,1 @@
+# global_game_market_research
